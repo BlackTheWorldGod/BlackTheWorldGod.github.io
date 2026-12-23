@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.blacktheworldgod.twa",
+      "sha256_cert_fingerprints": [
+        "C4:54:96:17:91:C0:69:79:2D:FB:CE:1C:3D:83:47:E8:66:14:EF:40:FF:9C:B8:C5:14:28:F8:7C:BB:F5:89:0A"
+      ]
+    }
+  }
+]
